@@ -21,6 +21,8 @@ define(['N/record', 'N/search'],
 
             var newRecord = scriptContext.newRecord;
             //Addded button Logic
+
+
         }
 
         /**
@@ -45,6 +47,8 @@ define(['N/record', 'N/search'],
          */
         const afterSubmit = (scriptContext) => {
 
+
+            //Send email logoc
         }
 
         return {beforeLoad, beforeSubmit, afterSubmit}
